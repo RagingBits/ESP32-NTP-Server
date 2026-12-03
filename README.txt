@@ -110,9 +110,10 @@ ADVANCED
     
     EraseChip - Fully Erases the ESP32 Wroom flash content.
     ReadFullImage - Copy the FULL ESP32 Wroom flash content into a file named by field PROG_SINGLE_BINARY.
-    Programmer - It fills the ESP32 Wroom flash with the content of the file named by PROG_BINARY. 
+    Programmer - It fills the ESP32 Wroom flash with the content of the file named by PROG_BINARY. (Always use *.ser files)
                  The programming starts at address zero. 
                  It's used in tandem with ReadFullImage for an automated production process.
+    The latest versions have OTA update via *.upd files.
     
     
     Hardware:

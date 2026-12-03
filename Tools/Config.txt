@@ -1,5 +1,5 @@
-PROG_BINARY=ntp_server.ino.esp32da.bin
-PROG_SINGLE_BINARY=full_image.bin
-SAVE_SINGLE_BINARY=full_image.bin
+PROG_BINARY=ntp_server_ota_v1.6.1.ser
+PROG_SINGLE_BINARY=full_image.ser
+SAVE_SINGLE_BINARY=full_image.ser
 PROG_BAUD=921600
 PROG_PORT=COM4
