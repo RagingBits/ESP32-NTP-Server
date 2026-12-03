@@ -113,7 +113,8 @@ ADVANCED
     Programmer - It fills the ESP32 Wroom flash with the content of the file named by PROG_BINARY. (Always use *.ser files)
                  The programming starts at address zero. 
                  It's used in tandem with ReadFullImage for an automated production process.
-    The latest versions have OTA update via *.upd files.
+    The latest versions have OTA update via *.upd files.  NEVER update *.ser files via OTA or the only recovery is a full erase and reprogram via serial port. 
+    Any further user code modifications can be updateds by OTA (if OTA kept) by simply exporting the compiled binary from the IDE and renaming it to a *.upd file type. 
     
     
     Hardware:
